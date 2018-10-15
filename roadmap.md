@@ -105,6 +105,12 @@
 * Support pour la customisation des tableaux de bord
 
 * Support pour la customisation des indicateurs pédagogiques
+  - Possibilités pour les enseignants de renseigner des badges \
+    (fonction1(historique de l'utilisateur) --> boolean : badge du bon programmeur Python) \
+    (fonction2(historique de l'utilisateur) --> boolean : badge dieu de la récursivité)
+  - Possibilités pour les enseignants de définir des alertes profs et élèves \
+    (fonction1(historique d'une promo) --> mail au prof : les élèves XXX et YYY sont en difficulté)
+    (fonction2(historique de l'utilisateur) --> boolean : mail élève vous êtes en difficulté, contacter votre enseignant)
 
 ## Mise en oeuvre des décorateurs
 	
