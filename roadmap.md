@@ -3,7 +3,7 @@
 ## À l'échelle d'un exercice
 
 * Tests d'un exercice sandbox pour Python \
-  (on vérifie que la solution hadcodé par le prof et placé dans la zone de réponse élève à pour grade 100 si on la jouait)
+  (on vérifie que la solution hardcodée par le prof et placé dans la zone de réponse élève à pour grade 100 si on la jouait)
   
 * Tests des QCM dans leur template associé \
   (on vérifie que le remplissage du formulaire avec les bonnes
@@ -18,7 +18,7 @@
   (Choses à spécifier ici !)
   
 * Bot vérifiant des champs définit et non définit d'un exo \
-  (Il s'agit de faire une vérification après le builder de toutes les clés dans le dictionnaire de l'exercice) \
+  (Il s'agit de faire **une vérification après le builder** de toutes les clés dans le dictionnaire de l'exercice) \
   (mise en place de boites de dialogue : Votre exercice n'est pas tagué par des notions, voulez-vous continuez ?)
   
 * Mise en place de vérification de clés : 
