@@ -43,6 +43,20 @@
   - Quels tests doivent passer sur master après chaque merge ?
   - Quels tests doivent passer sur master à chaque release ?
 
+# LTI
+## Remontée des notes
+
+1. Remontée des notes d'une activité (automatique ou bouton ?)
+
+
+
+# Wims
+## Exécution d'exercice Wims
+
+1. Chargement d'exercice wims non paramétré
+2. Chargement d'exercice wims paramétré
+3. Récupération des notes de wims
+
 # Activités, stratégies et décorateurs
 
 ## Spécifications de l'information
