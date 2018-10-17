@@ -1,13 +1,24 @@
 # Tests 
-This must be a recuring need in the project we must have **non regression** testing of the features we build.
+This must be a recurring need in the project we must have ** non-regression** testing of the features we build.
 Each feature must be associated with a **user story** or **use case** and the top level test must show that the user story is possible on the software. 
-Unit testing must be put in place every where to simplify the search for bugs.
+Unit testing must be put in place everywhere to simplify the search for bugs.
 
 See the general page on [[testing|testing]]
-# LTI
-## Remontée des notes
 
-1. Remontée des notes d'une activité (automatique ou bouton ?)
+
+# LTI: Learning tools interoperability 
+
+The LTI protocol must be implemented to let people using LMS like moodle and blackboard and else be able to use the platform. 
+
+Actually, the connection is as follow:
+- an LMS must be declared in the platform (with a secret key).
+- an LMS user is created on the platform on the first connection from the LMS
+- when a link is clicked in the LMS a new browser page to the platform is opened
+
+## What's missing 
+1. Send back the marks back to the LMS  (automatic or on demand ?) 
+2. a backlink  to the LMS #100
+3. the possibility of a graphical integration (javascript)
 
 
 
