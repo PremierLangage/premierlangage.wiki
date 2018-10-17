@@ -1,48 +1,9 @@
-# Tests et Robustesse
+# Tests 
+This must be a recuring need in the project we must have **non regression** testing of the features we build.
+Each feature must be associated with a **user story** or **use case** and the top level test must show that the user story is possible on the software. 
+Unit testing must be put in place every where to simplify the search for bugs.
 
-## À l'échelle d'un exercice
-
-* Tests d'un exercice sandbox pour Python \
-  (on vérifie que la solution hardcodée par le prof et placé dans la zone de réponse élève à pour grade 100 si on la jouait)
-  
-* Tests des QCM dans leur template associé \
-  (on vérifie que le remplissage du formulaire avec les bonnes
-  réponses donne le grade de 100 à chaque question)
-  
-* Tests des exos à énoncé aléatoire connaissant leur solution \
-  (on test la chaine exo --> build --> grader --> 100/100 pour 3 graines aléatoires) \
-  (sauf si les graines sont imposées dans une liste finie)
-
-* API de tests pour tous les exercices connaissant leur solution \
-  (que dois coder le prof/programmeur dans son template pour bénéficier d'une moulinette de tests automatiques ?) \
-  (Choses à spécifier ici !)
-  
-* Bot vérifiant des champs définit et non définit d'un exo \
-  (Il s'agit de faire **une vérification après le builder** de toutes les clés dans le dictionnaire de l'exercice) \
-  (mise en place de boites de dialogue : Votre exercice n'est pas tagué par des notions, voulez-vous continuez ?)
-  
-* Mise en place de vérification de clés : 
-  - clés définit par héritage avec les templates 
-  - clés définit après building
-  - clés définit après le grading \
-  Par exemple : \
-  ```required_key_after_build=seed&soluce&size&nb_answer_good``` \
-  (Un script simule ensuite la construction/notation de l'exo et vérifie que le dictionnaire à été spécifié sur les clés voulues)
-  
-## À l'échelle d'un dépot enseignant (actuel) ou d'un répertoire home utilisateur (futur)
-  
-* Automatisation complète de la chaîne de tests : 
-  - Collecte automatique des exercices \
-  (on renseigne juste un directory et ça va chercher pour les fichiers du types *.pl)
-  - Lecture des méthodes de tests exo par exo \
-  (en cherchant dans leur templates les champs autorisant des tests automatiques)
-  - Vérification des clés sur les exos ayant des clés exigées "required_key...."
-  - Résumé et statistiques (timing) sur un repo entiers d'exos (sur un répertoire entier)
-  
-* Définition de la rétro-compatibilité pour PL : (rien à coder mais des exigences à décider...)
-  - Quels tests doivent passer sur master après chaque merge ?
-  - Quels tests doivent passer sur master à chaque release ?
-
+See the general page on [[testing|testing]]
 # LTI
 ## Remontée des notes
 
