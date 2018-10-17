@@ -123,3 +123,8 @@ Actually, the connection is as follow:
 * Décorateurs sur stratégie
   - Customisation de la nouveauté \
     (exercice sur nouvelles notions <----> renforcement sur notions déjà connues)
+
+# Docker File 
+
+Comment fait on pour avoir sur la sandbox un module python exemple comment avoir sympy.
+
