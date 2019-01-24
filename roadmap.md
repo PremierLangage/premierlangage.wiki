@@ -1,12 +1,16 @@
-# Tests 
-This must be a recurring need in the project we must have ** non-regression** testing of the features we build.
+# RoadMap up to 12/01/2018
+## Tests 
+This is a recurring need of the project, we must have ** non-regression** testing of the features we build.
 Each feature must be associated with a **user story** or **use case** and the top level test must show that the user story is possible on the software. 
 Unit testing must be put in place everywhere to simplify the search for bugs.
 
 See the general page on [[testing|testing]]
+## A full_editor 
+The current editor is unprofessional, clumsy, and slow. No multi files editing, no highlighting, the read-only files are not openable in the editor. CTRL-S doesn't work, and a lot of tools are missing to give a good user experience.
 
+# RoadMap up to 1/05/2019
 
-# LTI: Learning tools interoperability 
+## LTI: Learning tools interoperability 
 
 The LTI protocol must be implemented to let people using LMS like moodle and blackboard and else be able to use the platform. 
 
@@ -15,19 +19,9 @@ Actually, the connection is as follow:
 - an LMS user is created on the platform on the first connection from the LMS
 - when a link is clicked in the LMS a new browser page to the platform is opened
 
-## What's missing 
+### What's missing 
 1. Send back the marks back to the LMS  (automatic or on demand ?) 
 2. a backlink  to the LMS #100
-3. the possibility of a graphical integration (javascript)
-
-
-
-# Wims
-## Exécution d'exercice Wims
-
-1. Chargement d'exercice wims non paramétré
-2. Chargement d'exercice wims paramétré
-3. Récupération des notes de wims
 
 # Activités, stratégies et décorateurs
 
@@ -130,3 +124,10 @@ Comment fait on pour avoir sur la sandbox un module python exemple comment avoir
 Et Sage c'est quand ?
 
 
+
+# Wims
+## Exécution d'exercices Wims
+
+1. Chargement d'exercices wims non paramétré
+2. Chargement d'exercices wims paramétré
+3. Récupération des notes de wims
